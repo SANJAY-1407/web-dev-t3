@@ -1,0 +1,24 @@
+{
+  "name": "crm-pro-system",
+  "version": "1.0.0",
+  "description": "CRM Pro – Customer Management System (WD-CRM-001) by Data Alcott Systems",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve . -l 3000",
+    "dev": "live-server . --port=5500 --open=index.html",
+    "check": "node --check script.js"
+  },
+  "keywords": [
+    "crm",
+    "customer-management",
+    "chartjs",
+    "localstorage",
+    "vanilla-js"
+  ],
+  "author": "Data Alcott Systems",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.4"
+  }
+}
